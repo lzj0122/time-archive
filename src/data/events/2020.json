@@ -8,7 +8,9 @@
   "facts": [
     { "text": "2020 年 7 月 31 日，北斗三号全球卫星导航系统正式开通。", "sourceId": "S1" },
     { "text": "北斗系统坚持自主创新，形成了从区域服务到全球服务的能力。", "sourceId": "S1" },
-    { "text": "北斗服务已广泛应用于交通运输、农林渔业、防灾减灾等领域，并逐步走向全球。", "sourceId": "S2" }
+    { "text": "北斗服务已广泛应用于交通运输、农林渔业、防灾减灾等领域，并逐步走向全球。", "sourceId": "S2" },
+    { "text": "2020 年 6 月，北斗三号全球星座部署全面完成；两年半时间高密度发射 18 箭 30 星。", "sourceId": "S1" },
+    { "text": "北斗建设实践孕育了“自主创新、开放融合、万众一心、追求卓越”的新时代北斗精神。", "sourceId": "S1" }
   ],
   "letter": {
     "author": "沈野（虚构）",
@@ -27,7 +29,9 @@
   "data": [
     { "label": "北斗三号正式开通", "value": "7 月 31 日", "unit": "", "year": 2020, "sourceId": "S1" },
     { "label": "全球系统组网卫星", "value": "30", "unit": "颗", "year": 2020, "sourceId": "S1" },
-    { "label": "系统服务范围", "value": "全球", "unit": "", "year": 2020, "sourceId": "S2" }
+    { "label": "系统服务范围", "value": "全球", "unit": "", "year": 2020, "sourceId": "S2" },
+    { "label": "全球星座部署全面完成", "value": "2020 年 6 月", "unit": "", "year": 2020, "sourceId": "S1" },
+    { "label": "高密度组网发射", "value": "18 箭 30 星", "unit": "", "year": 2020, "sourceId": "S1" }
   ],
   "graph": {
     "nodes": [
@@ -38,7 +42,8 @@
       { "id": "transport", "name": "交通运输", "category": "应用", "description": "为车辆、船舶和交通管理提供定位与调度支持。" },
       { "id": "agriculture", "name": "精准农业", "category": "应用", "description": "支持农机自动驾驶、作业监测与精细化管理。" },
       { "id": "disaster", "name": "防灾减灾", "category": "应用", "description": "用于灾害监测、预警和应急救援通信。" },
-      { "id": "global-service", "name": "全球服务", "category": "国际", "description": "北斗产品与服务进入多个国家和地区，参与全球卫星导航合作。" }
+      { "id": "global-service", "name": "全球服务", "category": "国际", "description": "北斗产品与服务进入多个国家和地区，参与全球卫星导航合作。" },
+      { "id": "beidou-spirit", "name": "新时代北斗精神", "category": "精神", "description": "自主创新、开放融合、万众一心、追求卓越。" }
     ],
     "links": [
       { "source": "launch", "target": "beidou-3", "label": "组网" },
@@ -47,7 +52,8 @@
       { "source": "global-system", "target": "transport", "label": "服务" },
       { "source": "global-system", "target": "agriculture", "label": "服务" },
       { "source": "global-system", "target": "disaster", "label": "服务" },
-      { "source": "global-system", "target": "global-service", "label": "走向世界" }
+      { "source": "global-system", "target": "global-service", "label": "走向世界" },
+      { "source": "beidou-3", "target": "beidou-spirit", "label": "孕育" }
     ]
   },
   "agents": {
@@ -63,8 +69,8 @@
       "prompt": "依据事件来源解释北斗三号开通的过程、技术特点与社会影响，并为关键判断标注来源。",
       "citationRequired": true,
       "demo": {
-        "reply": "2020 年 7 月 31 日，北斗三号全球卫星导航系统正式开通。北斗坚持自主创新，形成从区域服务到全球服务的能力，并在交通运输、农林渔业、防灾减灾等领域得到广泛应用。[S1][S2]",
-        "citationNodeIds": ["beidou-3", "global-system", "self-reliance", "transport", "agriculture"]
+        "reply": "2020 年 7 月 31 日，北斗三号全球卫星导航系统正式开通，建成暨开通仪式在北京举行。[S1]\n\n北斗三号采用“混合式”星座构型，两年半时间高密度发射 18 箭 30 星，2020 年 6 月星座部署全面完成。[S1]\n\n北斗坚持自主创新，在建设实践中孕育了“自主创新、开放融合、万众一心、追求卓越”的新时代北斗精神。[S1]\n\n北斗服务已广泛应用于交通运输、农林渔业、防灾减灾、气象等重点行业，面向全球用户提供全天候、高精度的定位导航授时服务。[S1][S2]",
+        "citationNodeIds": ["beidou-3", "global-system", "launch", "self-reliance", "beidou-spirit", "transport", "agriculture", "disaster"]
       }
     }
   },

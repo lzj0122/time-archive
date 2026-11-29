@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">2020 年北斗三号全球卫星导航系统正式开通主题示意</title>
+  <desc id="desc">以开通日期、地点与全球组网为主题的自制信息图，不是历史现场照片。</desc>
+  <rect width="1600" height="900" fill="#f4efe4"/>
+  <rect x="0" y="0" width="28" height="900" fill="#a33b2b"/>
+  <circle cx="1310" cy="180" r="250" fill="#15324a" opacity="0.06"/>
+  <ellipse cx="1310" cy="180" rx="230" ry="86" fill="none" stroke="#15324a" stroke-width="2" opacity="0.22"/>
+  <ellipse cx="1310" cy="180" rx="170" ry="150" fill="none" stroke="#15324a" stroke-width="2" opacity="0.16"/>
+  <ellipse cx="1310" cy="180" rx="110" ry="110" fill="none" stroke="#a33b2b" stroke-width="3" opacity="0.3"/>
+  <circle cx="1310" cy="180" r="46" fill="#15324a" opacity="0.85"/>
+  <circle cx="1540" cy="180" r="10" fill="#a33b2b"/>
+  <circle cx="1310" cy="30" r="10" fill="#15324a"/>
+  <circle cx="1200" cy="266" r="10" fill="#15324a"/>
+  <text x="120" y="120" fill="#15324a" font-family="sans-serif" font-size="28" letter-spacing="8">TIME ARCHIVE · 2020</text>
+  <text x="120" y="280" fill="#15324a" font-family="serif" font-size="112" font-weight="700">2020 · 北斗</text>
+  <text x="124" y="370" fill="#a33b2b" font-family="serif" font-size="52">北斗三号全球卫星导航系统正式开通</text>
+  <line x1="124" y1="430" x2="1470" y2="430" stroke="#15324a" stroke-width="2" opacity="0.25"/>
+  <g font-family="sans-serif">
+    <rect x="124" y="500" width="400" height="210" rx="18" fill="#ffffff" opacity="0.72"/>
+    <rect x="554" y="500" width="400" height="210" rx="18" fill="#ffffff" opacity="0.72"/>
+    <rect x="984" y="500" width="486" height="210" rx="18" fill="#ffffff" opacity="0.72"/>
+    <text x="164" y="558" fill="#15324a" font-size="26" letter-spacing="4">开通日期</text>
+    <text x="164" y="644" fill="#15324a" font-family="serif" font-size="46" font-weight="700">7 月 31 日</text>
+    <text x="594" y="558" fill="#15324a" font-size="26" letter-spacing="4">开通仪式地点</text>
+    <text x="594" y="644" fill="#15324a" font-family="serif" font-size="46" font-weight="700">北京</text>
+    <text x="1024" y="558" fill="#15324a" font-size="26" letter-spacing="4">全球组网</text>
+    <text x="1024" y="632" fill="#15324a" font-family="serif" font-size="38" font-weight="700">30 颗组网卫星</text>
+    <text x="1024" y="684" fill="#a33b2b" font-family="serif" font-size="34">服务全球 · 造福人类</text>
+  </g>
+  <text x="124" y="806" fill="#15324a" font-family="sans-serif" font-size="26">依据：人民日报（共产党员网转载）、中国气象局官方报道</text>
+  <text x="124" y="850" fill="#a33b2b" font-family="sans-serif" font-size="24">Time Archive 项目组自制 · 2026-11-29 · CC0（自制） · 示意，非历史现场照片</text>
+</svg>
