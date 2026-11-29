@@ -312,10 +312,10 @@
       "title": "北斗三号全球组网构成（自制示意图）",
       "status": "ready",
       "license": "CC0（自制）",
-      "source": "Time Archive 项目内自制（无外部素材）",
+      "source": "Time Archive 项目内自制；数据依据：https://www.beidou.gov.cn/yw/xwzx/202006/t20200615_20649.html",
       "credit": "Time Archive 项目组（AI 辅助绘制）；制作日期：2026-11-29",
       "localPath": "/media/events/2020-gallery-1.svg",
-      "caption": "以 30 颗组网卫星和 MEO 24 颗、IGSO 3 颗、GEO 3 颗说明构成；轨道比例为示意，非历史现场照片。"
+      "caption": "以 30 颗组网卫星和 MEO 24 颗、IGSO 3 颗、GEO 3 颗说明构成；据中国卫星导航系统办公室，轨道比例为示意，非历史现场照片。"
     },
     {
       "id": "2020-gallery-2",
