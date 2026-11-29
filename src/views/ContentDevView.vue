@@ -22,6 +22,28 @@ function mediaEntries(event) {
   })
 }
 
+function readingLength(event) {
+  const text = [
+    event.summary,
+    ...event.facts.map((fact) => fact.text),
+    event.letter.body,
+    ...event.data.flatMap((item) => [item.label, String(item.value), item.unit]),
+    ...event.graph.nodes.flatMap((node) => [node.name, node.description]),
+    ...event.sources.map((source) => source.title),
+  ]
+  if (event.deepDive) {
+    const dive = event.deepDive
+    text.push(
+      dive.lead,
+      ...dive.sections.flatMap((section) => [section.title, section.body]),
+      ...dive.timeline.map((item) => item.text),
+      ...dive.terms.flatMap((item) => [item.term, item.definition]),
+      ...dive.questions.flatMap((item) => [item.question, item.answer]),
+    )
+  }
+  return text.join('').replace(/\s/g, '').length
+}
+
 function completeness(event) {
   const entries = mediaEntries(event)
   const readyMedia = entries.filter((item) => item.status === 'ready').length
@@ -36,6 +58,7 @@ function completeness(event) {
       && event.agents.historian.prompt
       && event.agents.historian.citationRequired,
     ),
+    deepDive: Boolean(event.deepDive) && readingLength(event) >= 3000 && readingLength(event) <= 4000,
   }
 
   return {
@@ -50,6 +73,8 @@ function completeness(event) {
 const rows = computed(() => eventStore.loadEvents().map((event) => ({
   event,
   check: completeness(event),
+  readingCharacters: readingLength(event),
+  readingMinutes: Math.round(readingLength(event) / 350),
   sourceCount: sourcesManifest[event.id]?.length || 0,
 })))
 </script>
@@ -69,7 +94,7 @@ const rows = computed(() => eventStore.loadEvents().map((event) => ({
 
     <div class="content-dev-summary" aria-label="内容校验摘要">
       <span><strong>{{ rows.length }}</strong> 个事件</span>
-      <span><strong>{{ rows.reduce((sum, row) => sum + row.check.completeCount, 0) }} / 30</strong> 个分区完整</span>
+      <span><strong>{{ rows.reduce((sum, row) => sum + row.check.completeCount, 0) }} / 36</strong> 个分区完整</span>
       <span><strong>{{ rows.reduce((sum, row) => sum + row.check.mediaReady, 0) }} / {{ rows.reduce((sum, row) => sum + row.check.mediaTotal, 0) }}</strong> 项媒体可用</span>
     </div>
 
@@ -80,8 +105,8 @@ const rows = computed(() => eventStore.loadEvents().map((event) => ({
             <p class="content-dev-card__index">EVENT {{ row.event.year }}</p>
             <h2>{{ row.event.title }} <span>{{ row.event.subtitle }}</span></h2>
           </div>
-          <div class="content-dev-card__score" :class="{ 'is-complete': row.check.completeCount === 5 }">
-            {{ row.check.completeCount }}/5
+          <div class="content-dev-card__score" :class="{ 'is-complete': row.check.completeCount === 6 }">
+            {{ row.check.completeCount }}/6
           </div>
         </header>
 
@@ -107,6 +132,10 @@ const rows = computed(() => eventStore.loadEvents().map((event) => ({
           <div :class="{ 'is-ready': row.check.agents }">
             <dt>双声档案员</dt>
             <dd>{{ row.check.agents ? '角色与引用约束齐备' : '待补齐' }}</dd>
+          </div>
+          <div :class="{ 'is-ready': row.check.deepDive }">
+            <dt>单事件深度</dt>
+            <dd>{{ row.readingCharacters }} 字 / 约 {{ row.readingMinutes }} 分钟</dd>
           </div>
         </dl>
 

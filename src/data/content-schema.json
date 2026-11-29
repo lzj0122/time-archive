@@ -136,6 +136,84 @@
         }
       }
     },
+    "deepDive": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lead", "sections", "timeline", "terms", "questions"],
+      "properties": {
+        "lead": { "$ref": "#/definitions/nonEmpty" },
+        "sections": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title", "body", "sourceIds"],
+            "properties": {
+              "title": { "$ref": "#/definitions/nonEmpty" },
+              "body": { "$ref": "#/definitions/nonEmpty" },
+              "sourceIds": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": { "$ref": "#/definitions/nonEmpty" }
+              }
+            }
+          }
+        },
+        "timeline": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["year", "text", "sourceId"],
+            "properties": {
+              "year": { "type": "integer" },
+              "text": { "$ref": "#/definitions/nonEmpty" },
+              "sourceId": { "$ref": "#/definitions/nonEmpty" }
+            }
+          }
+        },
+        "terms": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["term", "definition"],
+            "properties": {
+              "term": { "$ref": "#/definitions/nonEmpty" },
+              "definition": { "$ref": "#/definitions/nonEmpty" },
+              "sourceId": { "$ref": "#/definitions/nonEmpty" }
+            }
+          }
+        },
+        "questions": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["question", "answer", "sourceIds"],
+            "properties": {
+              "question": { "$ref": "#/definitions/nonEmpty" },
+              "answer": { "$ref": "#/definitions/nonEmpty" },
+              "sourceIds": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": { "$ref": "#/definitions/nonEmpty" }
+              }
+            }
+          }
+        }
+      }
+    },
     "agents": {
       "type": "object",
       "required": ["witness", "historian"],

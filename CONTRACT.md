@@ -1,6 +1,6 @@
 # Time Archive 接口契约
 
-版本：v0.2（内容接入阶段）  
+版本：v0.3（单事件阅读深度）  
 适用项目：`time-archive`  
 内容根目录：`src/data/events/`
 
@@ -83,6 +83,21 @@
       "sourceId": "string，必须存在于 sources"
     }
   ],
+  "deepDive": {
+    "lead": "string，阅读导引",
+    "sections": [
+      { "title": "string", "body": "string", "sourceIds": ["S1"] }
+    ],
+    "timeline": [
+      { "year": 1919, "text": "string", "sourceId": "S1" }
+    ],
+    "terms": [
+      { "term": "string", "definition": "string", "sourceId": "S1，可选" }
+    ],
+    "questions": [
+      { "question": "string", "answer": "string", "sourceIds": ["S1"] }
+    ]
+  },
   "agents": {
     "witness": {
       "prompt": "string",
@@ -110,7 +125,8 @@
 ### 校验规则
 
 - `id` 与文件名一致，且属于：`1919`、`1921`、`1949`、`1964`、`1978`、`2020`。
-- `facts[].sourceId`、`data[].sourceId` 必须能在 `sources[].id` 中找到。
+- `facts[].sourceId`、`data[].sourceId`、`deepDive` 中所有 `sourceId` / `sourceIds` 必须能在 `sources[].id` 中找到。
+- `deepDive.sections`、`timeline`、`terms`、`questions` 分别固定为 4、5、5、4 条；提供时，事件可见正文合计须为 3000–4000 个非空白字符，对应约 8–12 分钟阅读。
 - `graph.nodes[].id` 唯一；`graph.links` 的 `source` 和 `target` 必须存在。
 - 媒体、音频、肖像必须提供 `credit` 和 `license`；缺失素材使用明确的 `TODO` 标记，不编造来源。
 - 亲历者只能是虚构普通人，必须带文学化演绎免责声明；考据官必须引用 `sources`。

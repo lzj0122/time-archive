@@ -16,6 +16,30 @@ function nonEmpty(value) {
   return typeof value === 'string' && value.trim().length > 0
 }
 
+function readingCharacterCount(event) {
+  const text = [
+    event.summary,
+    ...event.facts.map((fact) => fact.text),
+    event.letter.body,
+    ...event.data.flatMap((item) => [item.label, String(item.value), item.unit]),
+    ...event.graph.nodes.flatMap((node) => [node.name, node.description]),
+    ...event.sources.map((source) => source.title),
+  ]
+
+  if (event.deepDive) {
+    const dive = event.deepDive
+    text.push(
+      dive.lead,
+      ...dive.sections.flatMap((section) => [section.title, section.body]),
+      ...dive.timeline.map((item) => item.text),
+      ...dive.terms.flatMap((item) => [item.term, item.definition]),
+      ...dive.questions.flatMap((item) => [item.question, item.answer]),
+    )
+  }
+
+  return text.join('').replace(/\s/g, '').length
+}
+
 const schema = await readJson('src/data/content-schema.json')
 const ajv = new Ajv({ allErrors: true, strict: false })
 const validate = ajv.compile(schema)
@@ -50,6 +74,25 @@ for (const id of expectedIds) {
   for (const item of event.data) {
     if (!sourceIds.includes(item.sourceId)) {
       errors.push(`${prefix} data references unknown source ${item.sourceId}`)
+    }
+  }
+
+  if (event.deepDive) {
+    const references = [
+      ...event.deepDive.sections.flatMap((section) => section.sourceIds),
+      ...event.deepDive.timeline.map((item) => item.sourceId),
+      ...event.deepDive.terms.map((item) => item.sourceId).filter(Boolean),
+      ...event.deepDive.questions.flatMap((item) => item.sourceIds),
+    ]
+    for (const sourceId of references) {
+      if (!sourceIds.includes(sourceId)) {
+        errors.push(`${prefix} deepDive references unknown source ${sourceId}`)
+      }
+    }
+
+    const characters = readingCharacterCount(event)
+    if (characters < 3000 || characters > 4000) {
+      errors.push(`${prefix} reading length must be 3000–4000 characters; found ${characters}`)
     }
   }
 
