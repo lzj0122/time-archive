@@ -252,46 +252,46 @@
     {
       "id": "1978-gallery-1",
       "type": "image",
-      "title": "小岗村史料图",
-      "status": "missing",
-      "license": "待核实（仅接受 CC0/公版）",
-      "source": "待补充",
-      "credit": "待补充",
-      "caption": "待选：小岗村或农村改革相关公版史料。",
-      "reason": "尚未找到作者、来源与公版许可均可核验的图片。"
+      "title": "小岗村农村改革（自制示意图）",
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（AI 辅助绘制）；制作日期：2026-11-29",
+      "localPath": "/media/events/1978-gallery-1.svg",
+      "caption": "以契约、十八枚手印和“包干到户”关键词呈现小岗村改革起点；示意，非历史现场照片。"
     },
     {
       "id": "1978-gallery-2",
       "type": "image",
-      "title": "改革开放史料图二",
-      "status": "missing",
-      "license": "待核实（仅接受 CC0/公版）",
-      "source": "待补充",
-      "credit": "待补充",
-      "caption": "待选：十一届三中全会或经济特区相关公版史料。",
-      "reason": "尚未找到作者、来源与公版许可均可核验的图片。"
+      "title": "改革开放关键节点（自制示意图）",
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（AI 辅助绘制）；制作日期：2026-11-29",
+      "localPath": "/media/events/1978-gallery-2.svg",
+      "caption": "展示小岗村探索、十一届三中全会和深圳经济特区设立三个节点；1980 年为后续推进，示意非历史现场照片。"
     },
     {
       "id": "1978-video",
       "type": "video",
-      "title": "改革开放动态影像",
-      "status": "missing",
-      "license": "仅接受公版或自制",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：可用自制地图、时间线或街景动态图呈现变化。",
-      "reason": "尚未选定可核验的公版影像，也未生成自制动态影像。"
+      "title": "改革开放关键节点动态示意",
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（AI 辅助绘制与生成）；制作日期：2026-11-29",
+      "localPath": "/media/events/1978-timeline.mp4",
+      "caption": "以缓慢推镜呈现改革开放关键节点时间线；自制动态示意，无原始历史影像。"
     },
     {
       "id": "1978-ambient",
       "type": "audio",
       "title": "改革开放环境音",
-      "status": "missing",
-      "license": "仅接受 CC0",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：低音量、无对白的市集与空间环境声。",
-      "reason": "尚未选定 CC0 音源，也未生成 CC0 自制环境音。"
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（程序生成）；制作日期：2026-11-29",
+      "localPath": "/media/events/1978-ambient.wav",
+      "caption": "低音量、无对白的低频粉红噪声空间底噪；自制 CC0 环境音。"
     }
   ],
   "2020": [

@@ -249,11 +249,15 @@
 }
 
 .media-auxiliary li {
+  min-width: 0;
+  color: var(--site-muted);
+  font-size: 10px;
+}
+
+.media-auxiliary__meta {
   display: flex;
   justify-content: space-between;
   gap: 12px;
-  color: var(--site-muted);
-  font-size: 10px;
 }
 
 .media-auxiliary strong {
@@ -264,6 +268,34 @@
 
 .media-auxiliary strong.is-ready {
   color: var(--indigo);
+}
+
+.media-auxiliary video,
+.media-auxiliary audio {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 10px;
+}
+
+.media-auxiliary video {
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  background: #111b25;
+}
+
+.media-auxiliary__caption {
+  margin: 10px 0 4px;
+  color: var(--site-text);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.media-auxiliary small {
+  display: block;
+  color: var(--site-muted);
+  font-size: 9px;
+  line-height: 1.6;
 }
 
 .data-list {
