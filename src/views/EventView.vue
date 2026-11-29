@@ -164,8 +164,27 @@ function handleCitations(ids) {
 
         <ul class="media-auxiliary">
           <li v-for="item in auxiliaryMedia" :key="item.id">
-            <span>{{ item.title || item.id }}</span>
-            <strong :class="{ 'is-ready': item.status === 'ready' }">{{ item.status === 'ready' ? '已就绪' : '待补' }}</strong>
+            <div class="media-auxiliary__meta">
+              <span>{{ item.title || item.id }}</span>
+              <strong :class="{ 'is-ready': item.status === 'ready' }">{{ item.status === 'ready' ? '已就绪' : '待补' }}</strong>
+            </div>
+            <video
+              v-if="item.type === 'video' && mediaAvailable(item)"
+              :src="item.localPath"
+              controls
+              playsinline
+              preload="none"
+              @error="markMediaFailed(item.id)"
+            />
+            <audio
+              v-else-if="item.type === 'audio' && mediaAvailable(item)"
+              :src="item.localPath"
+              controls
+              preload="none"
+              @error="markMediaFailed(item.id)"
+            />
+            <p v-if="mediaAvailable(item)" class="media-auxiliary__caption">{{ item.caption }}</p>
+            <small v-if="mediaAvailable(item)">{{ item.credit }} · {{ item.license }}</small>
           </li>
         </ul>
       </article>
