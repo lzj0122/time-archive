@@ -4,11 +4,24 @@
   "title": "原子弹",
   "subtitle": "争气",
   "summary": "在技术封锁和艰苦条件下，科研人员、工程技术与管理人员及广大建设者协同攻关。1964 年 10 月 16 日，中国第一颗原子弹在新疆罗布泊爆炸成功，体现了自力更生、艰苦奋斗的“两弹一星”精神。",
-  "location": { "name": "新疆罗布泊", "lng": 90.2624, "lat": 40.4621 },
+  "location": {
+    "name": "新疆罗布泊",
+    "lng": 90.2624,
+    "lat": 40.4621
+  },
   "facts": [
-    { "text": "1964 年 10 月 16 日，中国第一颗原子弹在新疆罗布泊爆炸成功。", "sourceId": "S2" },
-    { "text": "1959 年苏联撤走全部在华专家后，我国进入全面自力更生的新阶段，科研人员在缺乏图纸和资料的条件下开展理论计算。", "sourceId": "S2" },
-    { "text": "一大批科学家、科研人员、工程技术与管理人员投身“两弹一星”研制，在戈壁荒滩、深山峡谷建立基地，体现了自力更生、艰苦奋斗、大力协同的精神。", "sourceId": "S1" }
+    {
+      "text": "1964 年 10 月 16 日，中国第一颗原子弹在新疆罗布泊爆炸成功。",
+      "sourceId": "S2"
+    },
+    {
+      "text": "1959 年苏联撤走全部在华专家后，我国进入全面自力更生的新阶段，科研人员在缺乏图纸和资料的条件下开展理论计算。",
+      "sourceId": "S2"
+    },
+    {
+      "text": "一大批科学家、科研人员、工程技术与管理人员投身“两弹一星”研制，在戈壁荒滩、深山峡谷建立基地，体现了自力更生、艰苦奋斗、大力协同的精神。",
+      "sourceId": "S1"
+    }
   ],
   "letter": {
     "author": "赵川（虚构）",
@@ -17,43 +30,166 @@
     "body": "风沙把帐篷打得作响，大家却很少说累。夜里抬头看星星，我总觉得，我们正在做一件很大的事。今天远处升起那团光时，没有人说话。过了很久，才有人轻轻喊了一句：成了。",
     "disclaimer": "文学化演绎：人物、书信与感受均为虚构，仅用于理解历史情境。"
   },
-  "character": { "mode": "none", "portrait": null, "modelPath": null },
+  "character": {
+    "mode": "none",
+    "portrait": null,
+    "modelPath": null
+  },
   "media": {
     "hero": "1964-hero",
-    "gallery": ["1964-gallery-1", "1964-gallery-2"],
+    "gallery": [
+      "1964-gallery-1",
+      "1964-gallery-2"
+    ],
     "video": "1964-video"
   },
-  "audio": { "ambient": "1964-ambient" },
+  "audio": {
+    "ambient": "1964-ambient"
+  },
   "data": [
-    { "label": "第一颗原子弹爆炸成功", "value": "1964 年 10 月 16 日", "unit": "", "year": 1964, "sourceId": "S2" },
-    { "label": "试验地点", "value": "新疆罗布泊", "unit": "", "year": 1964, "sourceId": "S2" },
-    { "label": "中央专委成立", "value": "1962 年 11 月", "unit": "", "year": 1962, "sourceId": "S1" },
-    { "label": "国防尖端科技方针", "value": "自力更生为主，争取外援为辅", "unit": "", "year": 1964, "sourceId": "S1" }
+    {
+      "label": "第一颗原子弹爆炸成功",
+      "value": "1964 年 10 月 16 日",
+      "unit": "",
+      "year": 1964,
+      "sourceId": "S2"
+    },
+    {
+      "label": "试验地点",
+      "value": "新疆罗布泊",
+      "unit": "",
+      "year": 1964,
+      "sourceId": "S2"
+    },
+    {
+      "label": "中央专委成立",
+      "value": "1962 年 11 月",
+      "unit": "",
+      "year": 1962,
+      "sourceId": "S1"
+    },
+    {
+      "label": "国防尖端科技方针",
+      "value": "自力更生为主，争取外援为辅",
+      "unit": "",
+      "year": 1964,
+      "sourceId": "S1"
+    }
   ],
   "graph": {
     "nodes": [
-      { "id": "atomic-bomb", "name": "第一颗原子弹爆炸成功", "category": "事件", "description": "1964 年 10 月 16 日，中国第一颗原子弹在新疆罗布泊爆炸成功。" },
-      { "id": "lop-nur", "name": "罗布泊试验场", "category": "地点", "description": "中国核试验基地在罗布泊建设，相关人员在艰苦环境中开展试验工作。" },
-      { "id": "qian-sanjqiang", "name": "钱三强", "category": "人物", "description": "核物理学家，为中国原子能事业和核武器研制作出重要贡献。" },
-      { "id": "deng-jiaxian", "name": "邓稼先", "category": "人物", "description": "为核事业隐姓埋名 28 年，长期投身国防科研。" },
-      { "id": "research-team", "name": "科研攻关团队", "category": "群体", "description": "科学家、科研人员、工程技术与管理人员协同完成理论、设计与实验任务。" },
-      { "id": "builders-team", "name": "基地建设者", "category": "群体", "description": "建设者在戈壁荒滩、深山峡谷建立基地，克服艰苦的自然条件。" },
-      { "id": "central-special-committee", "name": "中央专门委员会", "category": "机构", "description": "1962 年 11 月成立，以周恩来为主任，领导全国“一盘棋”、协同攻关。" },
-      { "id": "self-reliance", "name": "自力更生", "category": "精神", "description": "国防尖端科技贯彻执行“自力更生为主，争取外援为辅”的方针。" },
-      { "id": "two-bombs-one-satellite-spirit", "name": "“两弹一星”精神", "category": "精神", "description": "热爱祖国、无私奉献，自力更生、艰苦奋斗，大力协同、勇于登攀。" },
-      { "id": "defense", "name": "国防尖端科技", "category": "进程", "description": "核武器研制是新中国国防尖端科技事业的重要组成部分。" }
+      {
+        "id": "atomic-bomb",
+        "name": "第一颗原子弹爆炸成功",
+        "category": "事件",
+        "description": "1964 年 10 月 16 日，中国第一颗原子弹在新疆罗布泊爆炸成功。"
+      },
+      {
+        "id": "lop-nur",
+        "name": "罗布泊试验场",
+        "category": "地点",
+        "description": "中国核试验基地在罗布泊建设，相关人员在艰苦环境中开展试验工作。"
+      },
+      {
+        "id": "qian-sanjqiang",
+        "name": "钱三强",
+        "category": "人物",
+        "description": "核物理学家，为中国原子能事业和核武器研制作出重要贡献。"
+      },
+      {
+        "id": "deng-jiaxian",
+        "name": "邓稼先",
+        "category": "人物",
+        "description": "为核事业隐姓埋名 28 年，长期投身国防科研。"
+      },
+      {
+        "id": "research-team",
+        "name": "科研攻关团队",
+        "category": "群体",
+        "description": "科学家、科研人员、工程技术与管理人员协同完成理论、设计与实验任务。"
+      },
+      {
+        "id": "builders-team",
+        "name": "基地建设者",
+        "category": "群体",
+        "description": "建设者在戈壁荒滩、深山峡谷建立基地，克服艰苦的自然条件。"
+      },
+      {
+        "id": "central-special-committee",
+        "name": "中央专门委员会",
+        "category": "机构",
+        "description": "1962 年 11 月成立，以周恩来为主任，领导全国“一盘棋”、协同攻关。"
+      },
+      {
+        "id": "self-reliance",
+        "name": "自力更生",
+        "category": "精神",
+        "description": "国防尖端科技贯彻执行“自力更生为主，争取外援为辅”的方针。"
+      },
+      {
+        "id": "two-bombs-one-satellite-spirit",
+        "name": "“两弹一星”精神",
+        "category": "精神",
+        "description": "热爱祖国、无私奉献，自力更生、艰苦奋斗，大力协同、勇于登攀。"
+      },
+      {
+        "id": "defense",
+        "name": "国防尖端科技",
+        "category": "进程",
+        "description": "核武器研制是新中国国防尖端科技事业的重要组成部分。"
+      }
     ],
     "links": [
-      { "source": "central-special-committee", "target": "research-team", "label": "领导" },
-      { "source": "central-special-committee", "target": "builders-team", "label": "统筹" },
-      { "source": "research-team", "target": "atomic-bomb", "label": "攻关" },
-      { "source": "builders-team", "target": "lop-nur", "label": "建设" },
-      { "source": "qian-sanjqiang", "target": "research-team", "label": "贡献" },
-      { "source": "deng-jiaxian", "target": "research-team", "label": "贡献" },
-      { "source": "self-reliance", "target": "research-team", "label": "支撑" },
-      { "source": "two-bombs-one-satellite-spirit", "target": "research-team", "label": "凝聚" },
-      { "source": "atomic-bomb", "target": "lop-nur", "label": "试验于" },
-      { "source": "atomic-bomb", "target": "defense", "label": "推动" }
+      {
+        "source": "central-special-committee",
+        "target": "research-team",
+        "label": "领导"
+      },
+      {
+        "source": "central-special-committee",
+        "target": "builders-team",
+        "label": "统筹"
+      },
+      {
+        "source": "research-team",
+        "target": "atomic-bomb",
+        "label": "攻关"
+      },
+      {
+        "source": "builders-team",
+        "target": "lop-nur",
+        "label": "建设"
+      },
+      {
+        "source": "qian-sanjqiang",
+        "target": "research-team",
+        "label": "贡献"
+      },
+      {
+        "source": "deng-jiaxian",
+        "target": "research-team",
+        "label": "贡献"
+      },
+      {
+        "source": "self-reliance",
+        "target": "research-team",
+        "label": "支撑"
+      },
+      {
+        "source": "two-bombs-one-satellite-spirit",
+        "target": "research-team",
+        "label": "凝聚"
+      },
+      {
+        "source": "atomic-bomb",
+        "target": "lop-nur",
+        "label": "试验于"
+      },
+      {
+        "source": "atomic-bomb",
+        "target": "defense",
+        "label": "推动"
+      }
     ]
   },
   "agents": {
@@ -70,12 +206,157 @@
       "citationRequired": true,
       "demo": {
         "reply": "1964 年 10 月 16 日，中国第一颗原子弹在新疆罗布泊爆炸成功。[S2]\n\n1959 年苏联撤走全部在华专家后，我国进入全面自力更生的新阶段；1962 年 11 月中央专委成立，全国“一盘棋”、协同攻关。[S1][S2]\n\n“两弹一星”事业凝聚了科学家、科研人员、工程技术与管理人员的心血，形成了“热爱祖国、无私奉献，自力更生、艰苦奋斗，大力协同、勇于登攀”的精神。[S1]",
-        "citationNodeIds": ["atomic-bomb", "lop-nur", "research-team", "builders-team", "central-special-committee", "self-reliance", "two-bombs-one-satellite-spirit"]
+        "citationNodeIds": [
+          "atomic-bomb",
+          "lop-nur",
+          "research-team",
+          "builders-team",
+          "central-special-committee",
+          "self-reliance",
+          "two-bombs-one-satellite-spirit"
+        ]
       }
     }
   },
   "sources": [
-    { "id": "S1", "title": "【百个瞬间说百年】1964，“两弹一星”建功勋", "author": "新华社", "publisher": "共产党员网（转载）", "year": 2021, "url": "https://www.12371.cn/2021/05/29/ARTI1622273170464929.shtml", "accessed": "2026-11-29" },
-    { "id": "S2", "title": "60年前这条“爆炸性”新闻，至今仍让人心潮澎湃", "author": "央视新闻", "publisher": "共产党员网（转载）", "year": 2024, "url": "https://www.12371.cn/2024/10/16/ARTI1729059836821704.shtml", "accessed": "2026-11-29" }
-  ]
+    {
+      "id": "S1",
+      "title": "【百个瞬间说百年】1964，“两弹一星”建功勋",
+      "author": "新华社",
+      "publisher": "共产党员网（转载）",
+      "year": 2021,
+      "url": "https://www.12371.cn/2021/05/29/ARTI1622273170464929.shtml",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "S2",
+      "title": "60年前这条“爆炸性”新闻，至今仍让人心潮澎湃",
+      "author": "央视新闻",
+      "publisher": "共产党员网（转载）",
+      "year": 2024,
+      "url": "https://www.12371.cn/2024/10/16/ARTI1729059836821704.shtml",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "deepDive": {
+    "lead": "本档案按决策、攻关、爆炸、人物四条线阅读 1964：先了解 20 世纪 50 年代中期的战略决策与自力更生方针，再看 1959 年后科研人员在罗布泊的攻关，然后回到 10 月 16 日爆炸当天与中国政府声明，最后认识隐姓埋名的科学家群体与两弹一星精神。术语表解释中央专委、老邱等专名；理解问题覆盖方针、声明与速度对比。日期以来源为准，不拼接精确时刻。",
+    "sections": [
+      {
+        "title": "决策：自力更生为主的方针",
+        "body": "据新华社报道，20 世纪 50 年代中期，中共中央审时度势，果断决定发展以两弹一星为核心的国防尖端科学技术；我国国防尖端科技贯彻执行自力更生为主、争取外援为辅的方针，通过自己的科学研究和建设实践培养人才、掌握技术。1962 年 11 月，中央成立以周恩来为主任的专门委员会，简称中央专委；在中央专委领导下全国一盘棋、协同攻关，大大加速研制进程，原子弹研制率先于 1964 年实现突破。这一组织体制是理解中国尖端科技起步的关键，也解释了为何能在外援中断后继续推进。",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "title": "攻关：罗布泊上的自力更生",
+        "body": "央视新闻回顾：1959 年 6 月苏联撤走全部在华专家，我国进入全面自力更生的新阶段；在一无图纸二无资料的情况下，科研人员用计算尺、算盘进行理论计算，立志造出中国人自己的争气弹。罗布泊在成为核试验场区前几乎没有生命踪迹，被称为死亡之海，建设者在这里秘密施工，建起中国核试验基地。试验当天还有一套密语电波：原子弹代号老邱，容器代号梳妆台，连接引爆雷管的电缆代号辫子，8 点住上房、10 点半梳完辫子等暗语记录了最后的准备流程。这些密语既是保密需要，也成为今天还原试验当天流程的生动材料，荒滩上的秘密施工持续多年。",
+        "sourceIds": [
+          "S2"
+        ]
+      },
+      {
+        "title": "爆炸：东方巨响与政府声明",
+        "body": "1964 年 10 月 16 日，中国第一颗原子弹在新疆罗布泊爆炸成功，巨大火球转为蘑菇云冲天而起，中国成为继美国、苏联、英国、法国之后第五个拥有核武器的国家。当天周恩来在人民大会堂接见《东方红》演职人员时宣布喜讯，当晚中央人民广播电台连续播送消息，《人民日报》刊发号外。中国政府发表声明指出：中国一贯主张全面禁止和彻底销毁核武器，发展核武器是为了防御，在任何时候、任何情况下都不会首先使用核武器。这段声明是理解中国核政策边界的原始材料。声明把防御目的与不首先使用承诺同时宣示，构成中国核政策的公开起点。",
+        "sourceIds": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "人物与精神：隐姓埋名的群体",
+        "body": "S2 记述了一批隐姓埋名的科学家：邓稼先为核事业隐姓埋名 28 年，去世前一个月名字才被绝大多数国人知晓，生命最后时刻与于敏等人写下核武器发展建议书；林俊德坚守罗布泊 52 年，参与全部 45 次核试验；钱三强动员 15 名后来获两弹一星功勋荣誉的科学家回国；郭永怀在飞机失事时用身体保护绝密文件。从原子弹到氢弹，中国只用 2 年零 8 个月，快于美苏法。热爱祖国、无私奉献，自力更生、艰苦奋斗，大力协同、勇于登攀的两弹一星精神由此铸就。他们的经历说明，尖端事业的成功既靠组织体制，也靠个人的长期坚守与牺牲。",
+        "sourceIds": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "year": 1959,
+        "text": "6 月，苏联撤走全部在华专家，中国核武器研制进入全面自力更生阶段，科研人员在缺乏图纸资料的条件下用计算尺、算盘开展理论计算。",
+        "sourceId": "S2"
+      },
+      {
+        "year": 1962,
+        "text": "11 月，中央成立以周恩来为主任的专门委员会（中央专委），全国一盘棋协同攻关，大大加速两弹一星研制进程，原子弹研制率先突破。",
+        "sourceId": "S1"
+      },
+      {
+        "year": 1964,
+        "text": "10 月 16 日，中国第一颗原子弹在新疆罗布泊爆炸成功，蘑菇云腾空而起，中国成为第五个拥有核武器的国家；当晚电台播送消息、人民日报刊发号外。",
+        "sourceId": "S1"
+      },
+      {
+        "year": 1967,
+        "text": "6 月 17 日，中国第一颗氢弹空爆试验成功，成为世界上第四个掌握氢弹技术的国家；距第一颗原子弹爆炸仅 2 年零 8 个月，核武器研制继续推进。",
+        "sourceId": "S1"
+      },
+      {
+        "year": 1970,
+        "text": "4 月 24 日，中国用长征一号运载火箭成功发射第一颗人造卫星东方红一号，两弹一星事业由此延伸到航天领域，国防尖端科技继续推进。",
+        "sourceId": "S1"
+      }
+    ],
+    "terms": [
+      {
+        "term": "两弹一星",
+        "definition": "指原子弹（及后来的氢弹）、导弹与人造卫星。20 世纪 50 年代中期中央决定发展以其为核心的国防尖端科学技术。",
+        "sourceId": "S1"
+      },
+      {
+        "term": "中央专委",
+        "definition": "1962 年 11 月成立的中央专门委员会，周恩来任主任，领导全国一盘棋协同攻关，加速两弹一星研制进程，是协同攻关的组织核心。",
+        "sourceId": "S1"
+      },
+      {
+        "term": "不首先使用核武器",
+        "definition": "中国政府 1964 年声明的承诺：在任何时候、任何情况下都不会首先使用核武器；中国发展核武器是为了防御。",
+        "sourceId": "S1"
+      },
+      {
+        "term": "老邱",
+        "definition": "中国第一颗原子弹的代号，因其外形像巨大的球；装原子弹的容器代号梳妆台，连接引爆雷管的电缆代号辫子，密语电波记录了试验当天的准备流程。",
+        "sourceId": "S2"
+      },
+      {
+        "term": "两弹一星精神",
+        "definition": "热爱祖国、无私奉献，自力更生、艰苦奋斗，大力协同、勇于登攀。由两弹一星研制实践铸就，被视为中华民族宝贵精神财富。",
+        "sourceId": "S1"
+      }
+    ],
+    "questions": [
+      {
+        "question": "1959 年后中国为什么必须走自力更生道路？",
+        "answer": "据 S2，1959 年 6 月苏联撤走全部在华专家，外援中断，我国进入全面自力更生的新阶段；在一无图纸二无资料的情况下，科研人员用计算尺、算盘进行理论计算。S1 同时说明，自力更生为主、争取外援为辅本就是国防尖端科技的方针，通过自己的科研与建设实践培养人才、掌握技术。外部压力与既定方针叠加，使自力更生成为唯一可行路径。",
+        "sourceIds": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "question": "中国政府声明表达了什么核政策？",
+        "answer": "1964 年爆炸成功后中国政府发表声明：一贯主张全面禁止和彻底销毁核武器；中国发展核武器是为了防御；在任何时候、任何情况下都不会首先使用核武器。这三层表述把拥有核武器与防御目的、不首先使用承诺绑定，是理解中国核政策边界的原始材料。阅读时应把声明原文与后世阐释区分开，本档案仅转述声明内容并标注来源。",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "question": "从原子弹到氢弹的 2 年零 8 个月说明什么？",
+        "answer": "S2 给出对比：从第一颗原子弹爆炸到第一颗氢弹试验成功，美国用了 7 年零 3 个月，苏联 6 年零 3 个月，法国 8 年零 6 个月，中国只用 2 年零 8 个月。这一速度建立在中央专委统一领导、全国协同攻关与科研人员自力更生攻关的基础上。比较数据说明组织体制与人才投入的作用，但也不宜脱离当时国际环境与技术积累条件单独解读。",
+        "sourceIds": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "question": "如何理解干惊天动地事、做隐姓埋名人？",
+        "answer": "S2 以具体人物呈现这句话：邓稼先隐姓埋名 28 年，去世前一个月名字才被绝大多数国人知晓；林俊德坚守罗布泊 52 年，参与全部 45 次核试验，生命最后 10 小时仍整理机密文件；王淦昌化名王京 20 年，郭永怀在飞机失事时用身体保护绝密文件。保密要求与个人牺牲是这段历史的真实侧面，理解他们有助于理解两弹一星精神中无私奉献的含义。",
+        "sourceIds": [
+          "S2"
+        ]
+      }
+    ]
+  }
 }
