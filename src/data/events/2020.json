@@ -8,7 +8,8 @@
   "facts": [
     { "text": "2020 年 7 月 31 日，北斗三号全球卫星导航系统正式开通。", "sourceId": "S1" },
     { "text": "北斗系统坚持自主创新，形成了从区域服务到全球服务的能力。", "sourceId": "S1" },
-    { "text": "北斗服务已广泛应用于交通运输、农林渔业、防灾减灾等领域，并逐步走向全球。", "sourceId": "S2" }
+    { "text": "北斗服务已广泛应用于交通运输、农林渔业、防灾减灾等领域，并逐步走向全球。", "sourceId": "S2" },
+    { "text": "北斗三号全球星座由 24 颗 MEO、3 颗 IGSO 和 3 颗 GEO 卫星组成，共 30 颗。", "sourceId": "S3" }
   ],
   "letter": {
     "author": "沈野（虚构）",
@@ -70,6 +71,7 @@
   },
   "sources": [
     { "id": "S1", "title": "弘扬新时代北斗精神 服务全球造福人类", "author": "人民日报", "publisher": "共产党员网", "year": 2021, "url": "https://www.12371.cn/2021/12/14/ARTI1639437131704666.shtml", "accessed": "2026-11-29" },
-    { "id": "S2", "title": "《新时代的中国北斗》白皮书发布 “北斗+气象”全面应用格局形成", "author": "中国气象报社", "publisher": "中国气象局", "year": 2022, "url": "https://www.cma.gov.cn/2011xwzx/2011xqxxw/zwfw/202211/t20221109_5170889.html", "accessed": "2026-11-29" }
+    { "id": "S2", "title": "《新时代的中国北斗》白皮书发布 “北斗+气象”全面应用格局形成", "author": "中国气象报社", "publisher": "中国气象局", "year": 2022, "url": "https://www.cma.gov.cn/2011xwzx/2011xqxxw/zwfw/202211/t20221109_5170889.html", "accessed": "2026-11-29" },
+    { "id": "S3", "title": "“数”说北斗丨从起步到全球组网北斗建设的“三步走”", "author": "中国卫星导航系统办公室", "publisher": "中国卫星导航系统办公室", "year": 2020, "url": "https://www.beidou.gov.cn/yw/xwzx/202006/t20200615_20649.html", "accessed": "2026-11-29" }
   ]
 }
