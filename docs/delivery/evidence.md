@@ -2,7 +2,7 @@
 
 日期：2026-11-29  
 生产构建：`dist/`  
-公网站点：https://time-archive-du2g3ngip1t.qoder.zone
+公网发布版本：https://time-archive-du2g3ngip1t.qoder.zone
 
 ## 1. 八张精选截图
 
@@ -19,7 +19,7 @@
 
 ## 2. 自动验收
 
-完整结果：`acceptance-results.json`
+完整结果：`acceptance-results.json`（公网发布版本实测）
 
 覆盖项：
 
@@ -47,7 +47,7 @@
 
 - 分类得分：100；
 - 失败审计：0；
-- 使用生产构建；
+- 使用公网发布版本；
 - 浏览器：Microsoft Edge headless；
 - 审计类别：Accessibility。
 
