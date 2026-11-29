@@ -290,14 +290,14 @@
 }
 
 .button-primary {
-  color: #fff9ef;
-  background: var(--cinnabar-bright);
-  border-color: var(--cinnabar-bright);
+  color: #fffdf8;
+  background: var(--cinnabar-dark);
+  border-color: var(--cinnabar-dark);
 }
 
 .button-primary:hover {
-  background: #c94b38;
-  border-color: #c94b38;
+  background: #7f1f16;
+  border-color: #7f1f16;
 }
 
 .button-quiet {
@@ -1009,7 +1009,7 @@
 .index-row {
   width: 100%;
   display: grid;
-  grid-template-columns: 58px 120px minmax(150px, 1fr) minmax(220px, .9fr) 30px;
+  grid-template-columns: 58px 120px minmax(150px, 1fr) minmax(220px, .9fr) 68px 30px;
   align-items: center;
   gap: 22px;
   padding: 27px 8px 27px 0;
@@ -1054,6 +1054,16 @@
   color: #69757d;
   font-size: 12px;
   letter-spacing: .04em;
+}
+
+.index-state {
+  color: #69757d;
+  font-size: 11px;
+  text-align: center;
+}
+
+.index-row.is-complete .index-state {
+  color: #8c6634;
 }
 
 .index-arrow {
@@ -1193,6 +1203,17 @@
     grid-column: 3;
     grid-row: 2;
     font-size: 10px;
+  }
+
+  .index-state {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
   }
 
   .index-arrow {

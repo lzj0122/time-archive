@@ -47,6 +47,7 @@ async function startConversation() {
   messages.value = []
   isStreaming.value = true
   status.value = '正在展开双声对话'
+  emit('ask')
 
   try {
     await streamReply('witness', props.event.agents.witness.demo.reply, currentRun)

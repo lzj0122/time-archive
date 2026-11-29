@@ -266,9 +266,9 @@ em {
 }
 
 .button-primary {
-  color: var(--site-on-accent);
-  background: var(--site-accent);
-  border-color: var(--site-accent);
+  color: #fffdf8;
+  background: var(--cinnabar-dark);
+  border-color: var(--cinnabar-dark);
 }
 
 .button-primary:hover {

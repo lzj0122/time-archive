@@ -1,17 +1,24 @@
 <script setup>
-import { computed, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue'
 import { RouterLink, useRoute } from 'vue-router'
+import mediumZoom from 'medium-zoom'
 import DualAgentChat from '../components/DualAgentChat.vue'
 import KnowledgeGraph from '../components/KnowledgeGraph.vue'
+import DataPanel from '../components/DataPanel.vue'
 import mediaManifest from '../data/media.json'
 import { useEventStore } from '../stores/event'
 import { useSettingsStore } from '../stores/settings'
+import { useProgressStore } from '../stores/progress'
+import { useAmbientAudio } from '../composables/useAmbientAudio'
 
 const route = useRoute()
 const eventStore = useEventStore()
 const settingsStore = useSettingsStore()
+const progress = useProgressStore()
 const graphRef = ref(null)
 const failedMedia = ref([])
+let readObserver = null
+let galleryZoom = null
 
 const eventData = computed(() => eventStore.currentEvent)
 
@@ -61,15 +68,53 @@ const auxiliaryMedia = computed(() => [eventData.value?.media.video, eventData.v
   .filter(Boolean)
   .map((id) => mediaEntries.value.find((item) => item.id === id))
   .filter(Boolean))
+const ambientMedia = computed(() => auxiliaryMedia.value.find((item) => item.type === 'audio'))
+const { audioState, videoPlaying, toggleMuted, duckAmbient, restoreAmbient, setVideoPlaying } = useAmbientAudio(ambientMedia, settingsStore)
+
+function initGalleryZoom() {
+  galleryZoom?.detach()
+  galleryZoom = mediumZoom('.media-gallery img', {
+    margin: 24,
+    background: 'rgba(7, 22, 34, .92)',
+    scrollOffset: 72,
+  })
+}
 
 watch(
   () => route.params.id,
-  (id) => {
+  async (id) => {
     failedMedia.value = []
+    readObserver?.disconnect()
     eventStore.setCurrentEvent(id)
+    await nextTick()
+    initGalleryZoom()
+    const panel = document.querySelector('.deep-dive-panel')
+    if (!panel || !eventData.value) return
+    readObserver = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        progress.markRead(eventData.value.id)
+        readObserver?.disconnect()
+      }
+    }, { threshold: 0.12 })
+    readObserver.observe(panel)
   },
   { immediate: true },
 )
+
+onBeforeUnmount(() => {
+  readObserver?.disconnect()
+  galleryZoom?.detach()
+  galleryZoom = null
+})
+
+function handleAsked() {
+  if (eventData.value) progress.markAsked(eventData.value.id)
+  duckAmbient()
+}
+
+function completeArchive() {
+  if (eventData.value) progress.markCompleted(eventData.value.id)
+}
 
 function mediaAvailable(item) {
   return item?.status === 'ready' && item.localPath && !failedMedia.value.includes(item.id)
@@ -90,6 +135,7 @@ function scrollToSource(id) {
 
 function handleCitations(ids) {
   graphRef.value?.highlightNodes(ids)
+  restoreAmbient()
 }
 </script>
 
@@ -194,15 +240,20 @@ function handleCitations(ids) {
               controls
               playsinline
               preload="none"
+              @play="setVideoPlaying(true)"
+              @pause="setVideoPlaying(false)"
+              @ended="setVideoPlaying(false)"
               @error="markMediaFailed(item.id)"
-            />
-            <audio
-              v-else-if="item.type === 'audio' && mediaAvailable(item)"
-              :src="item.localPath"
-              controls
-              preload="none"
-              @error="markMediaFailed(item.id)"
-            />
+            >
+              <track kind="captions" src="/media/events/archive-captions.vtt" srclang="zh" label="中文说明" default>
+            </video>
+            <div v-else-if="item.type === 'audio' && mediaAvailable(item)" class="ambient-control">
+              <button class="button button-quiet" type="button" @click="toggleMuted">
+                {{ settingsStore.muted ? '开启环境音' : '关闭环境音' }}
+              </button>
+              <span role="status">{{ videoPlaying ? '视频播放中，环境音已降低' : audioState === 'playing' ? '环境音播放中' : audioState === 'muted' ? '环境音已静音' : audioState === 'unavailable' ? '环境音暂不可用' : '首次操作后播放' }}</span>
+            </div>
+            <a v-if="item.type === 'video' && failedMedia.includes(item.id)" :href="item.localPath">视频无法播放，请直接打开文件</a>
             <p v-if="mediaAvailable(item)" class="media-auxiliary__caption">{{ item.caption }}</p>
             <small v-if="mediaAvailable(item)">{{ item.credit }} · {{ item.license }}</small>
           </li>
@@ -212,7 +263,8 @@ function handleCitations(ids) {
       <article class="archive-panel data-panel">
         <span class="panel-index">05</span>
         <h2>档案数据</h2>
-        <dl class="data-list">
+        <DataPanel :data="eventData.data" :title="`${eventData.title}档案数据`" @source="scrollToSource" />
+        <dl class="data-list data-list--mobile">
           <div v-for="item in eventData.data" :key="`${item.label}-${item.year}`" class="data-item">
             <dt>{{ item.label }}</dt>
             <dd>
@@ -247,7 +299,7 @@ function handleCitations(ids) {
           </div>
           <span class="panel-tag panel-tag--accent">DEMO</span>
         </div>
-        <DualAgentChat :event="eventData" @cite="handleCitations" />
+        <DualAgentChat :event="eventData" @cite="handleCitations" @ask="handleAsked" />
       </article>
 
       <article v-if="eventData.deepDive" class="archive-panel deep-dive-panel">
@@ -323,6 +375,30 @@ function handleCitations(ids) {
               </div>
             </li>
           </ol>
+        </section>
+
+        <section class="completion-box" aria-labelledby="completion-title">
+          <div>
+            <p class="eyebrow">ARCHIVE PROGRESS</p>
+            <h3 id="completion-title">为这份档案留下一盏灯</h3>
+            <p>读完细读区并向两位档案员提问后，即可完成本档。六档全部完成后，山顶镜头解锁。</p>
+          </div>
+          <div class="completion-state">
+            <span :class="{ 'is-done': progress.readEvents.includes(eventData.id) }">
+              {{ progress.readEvents.includes(eventData.id) ? '已读' : '待读' }}
+            </span>
+            <span :class="{ 'is-done': progress.askedEvents.includes(eventData.id) }">
+              {{ progress.askedEvents.includes(eventData.id) ? '已问' : '待问' }}
+            </span>
+            <button
+              class="button button-primary"
+              type="button"
+              :disabled="!progress.canComplete(eventData.id) || progress.completedEvents.includes(eventData.id)"
+              @click="completeArchive"
+            >
+              {{ progress.completedEvents.includes(eventData.id) ? '本档已完成' : '完成本档' }}
+            </button>
+          </div>
         </section>
       </article>
 

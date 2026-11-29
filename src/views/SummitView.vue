@@ -7,6 +7,12 @@ const router = useRouter()
 const navigateWithInk = inject('navigateWithInk', null)
 const summitScene = ref(null)
 const years = ['1919', '1921', '1949', '1964', '1978', '2020']
+const summitData = [
+  { label: '自力更生', value: '1964.10.16', note: '第一颗原子弹爆炸成功', source: '1964 档案 · S2' },
+  { label: '协同攻关', value: '1962.11', note: '中央专委成立', source: '1964 档案 · S1' },
+  { label: '改革开放', value: '1978.12', note: '工作中心转向经济建设', source: '1978 档案 · S1' },
+  { label: '全球服务', value: '30 颗', note: '北斗三号组网卫星', source: '2020 档案 · S1' },
+]
 
 function go(path) {
   if (navigateWithInk) navigateWithInk(path)
@@ -39,6 +45,18 @@ function go(path) {
         <strong>知来路，明去处。</strong>
         <small>dolly zoom / 第二座山 / 六灯依次点亮</small>
       </div>
+      <section class="summit-data-panel" aria-labelledby="summit-data-title">
+        <header>
+          <p class="eyebrow">KEY COORDINATES / 大国重器</p>
+          <h2 id="summit-data-title">自立、改革，走向全球服务。</h2>
+        </header>
+        <dl>
+          <div v-for="item in summitData" :key="item.label">
+            <dt>{{ item.label }}</dt>
+            <dd><strong>{{ item.value }}</strong><span>{{ item.note }}</span><small>{{ item.source }}</small></dd>
+          </div>
+        </dl>
+      </section>
     </div>
   </section>
 </template>
