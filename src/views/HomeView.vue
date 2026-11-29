@@ -1,18 +1,21 @@
 <script setup>
 import { computed, inject, ref } from 'vue'
-import { useRouter } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 import ArchiveSeal from '../components/ArchiveSeal.vue'
 import ThreeRidge from '../components/ThreeRidge.vue'
 import { useArchiveMotion } from '../composables/useArchiveMotion'
 import { useHomeScroll } from '../composables/useHomeScroll'
 import { useTimelineSpring } from '../composables/useTimelineSpring'
+import { useProgressStore } from '../stores/progress'
 
 const router = useRouter()
+const route = useRoute()
 const navigateWithInk = inject('navigateWithInk', null)
 const pageRef = ref(null)
 const homeRef = ref(null)
 const sealRef = ref(null)
 const ridgeScene = ref(null)
+const progress = useProgressStore()
 
 const { isIntroPlaying, skipIntro } = useArchiveMotion(homeRef)
 useHomeScroll(pageRef, {
@@ -118,6 +121,10 @@ const activeEventId = computed(() => ridgeNodes[activeIndex.value]?.year || '191
           <button class="button button-primary" type="button" @click="openEvent(activeEventId)">
             <span>开启 {{ activeEventId }} 档案</span>
             <span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="button button-quiet" type="button" @click="openRoute('/map')">
+            <span>山河地图</span>
+            <span class="button-arrow" aria-hidden="true">→</span>
           </button>
           <button class="button button-quiet" type="button" @click="openRoute('/summit')">
             <span>前往山顶</span>
@@ -239,7 +246,7 @@ const activeEventId = computed(() => ridgeNodes[activeIndex.value]?.year || '191
                 <span class="dossier-seal" aria-hidden="true">{{ dossier.function }}</span>
               </div>
               <footer class="dossier-footer">
-                <span>待阅</span>
+                <span>{{ progress.completedEvents.includes(dossier.year) ? '已点亮' : '待阅' }}</span>
                 <span>0{{ index + 1 }} / 06</span>
               </footer>
             </div>
@@ -270,6 +277,10 @@ const activeEventId = computed(() => ridgeNodes[activeIndex.value]?.year || '191
 
       <ArchiveSeal ref="sealRef" />
 
+      <p v-if="route.query.locked === 'summit'" class="summit-lock-note" role="status">
+        山顶尚未解锁：完整阅读并完成六档案的双声提问后，六盏灯会依次亮起。
+      </p>
+
       <button v-if="isIntroPlaying" class="motion-skip" type="button" @click="skipIntro">
         跳过入场
       </button>
@@ -282,7 +293,7 @@ const activeEventId = computed(() => ridgeNodes[activeIndex.value]?.year || '191
             <p class="eyebrow"><span class="eyebrow-line"></span>卷宗索引 · 1919—2020</p>
             <h2 id="index-title">六座现场，<br />沿山脊展开。</h2>
           </div>
-          <p>选择一份档案，从背景走进现场。<br />每一段历史，都留下可以继续追问的线索。</p>
+          <p>选择一份档案，从背景走进现场。<br />已点亮 {{ progress.completedEvents.length }} / 6 盏山脊灯。</p>
         </header>
 
         <div class="index-progress" aria-hidden="true"><span></span></div>
@@ -292,6 +303,7 @@ const activeEventId = computed(() => ridgeNodes[activeIndex.value]?.year || '191
             v-for="(item, index) in indexItems"
             :key="item.id"
             class="index-row"
+            :class="{ 'is-complete': progress.completedEvents.includes(item.id) }"
             type="button"
             @click="openEvent(item.id)"
           >
@@ -299,6 +311,7 @@ const activeEventId = computed(() => ridgeNodes[activeIndex.value]?.year || '191
             <span class="index-year">{{ item.year }}</span>
             <span class="index-title">{{ item.title }}</span>
             <span class="index-note">{{ item.note }}</span>
+            <span class="index-state">{{ progress.completedEvents.includes(item.id) ? '已点亮' : '待阅' }}</span>
             <span class="index-arrow" aria-hidden="true">↗</span>
           </button>
         </div>

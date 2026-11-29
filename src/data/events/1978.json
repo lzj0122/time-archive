@@ -50,14 +50,14 @@
     {
       "label": "十一届三中全会召开",
       "value": "12 月",
-      "unit": "月",
+      "unit": "",
       "year": 1978,
       "sourceId": "S1"
     },
     {
       "label": "三中全会会期",
       "value": "18—22 日",
-      "unit": "日",
+      "unit": "",
       "year": 1978,
       "sourceId": "S1"
     },

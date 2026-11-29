@@ -25,7 +25,7 @@ provide('navigateWithInk', navigateWithInk)
 <template>
   <div class="app-shell" :class="{ 'is-home': isHome }">
     <header class="site-header">
-      <RouterLink class="brand" to="/" aria-label="时空档案首页">
+      <RouterLink class="brand" to="/">
         <span class="brand-seal" aria-hidden="true">时</span>
         <span class="brand-copy">
           <strong>时空档案</strong>
@@ -35,8 +35,9 @@ provide('navigateWithInk', navigateWithInk)
 
       <nav class="site-nav" aria-label="主导航">
         <RouterLink to="/"><span>01</span>时间山脊</RouterLink>
-        <RouterLink to="/event/1919"><span>02</span>事件档案</RouterLink>
-        <RouterLink to="/summit"><span>03</span>登顶</RouterLink>
+        <RouterLink to="/map"><span>02</span>山河地图</RouterLink>
+        <RouterLink to="/event/1919"><span>03</span>事件档案</RouterLink>
+        <RouterLink to="/summit"><span>04</span>登顶</RouterLink>
       </nav>
 
       <div class="header-progress" aria-label="山脊点灯进度">

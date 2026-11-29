@@ -1,0 +1,573 @@
+{
+  "desktop": {
+    "summitGuard": {
+      "path": "#/?locked=summit",
+      "overflow": false,
+      "title": "知来路，明去处。",
+      "progress": {},
+      "settings": {}
+    },
+    "home": {
+      "path": "#/",
+      "overflow": false,
+      "title": "知来路，明去处。",
+      "progress": {},
+      "settings": {},
+      "shot": "D:/Qoder/time-archive/artifacts/release-acceptance-20261129/01-home-desktop.png"
+    },
+    "map": {
+      "overflow": false,
+      "markers": [
+        {
+          "year": "1919",
+          "x": 582.12060546875,
+          "y": 695.76123046875
+        },
+        {
+          "year": "1921",
+          "x": 637.296875,
+          "y": 831.5
+        },
+        {
+          "year": "1949",
+          "x": 620.171875,
+          "y": 699.265625
+        },
+        {
+          "year": "1964",
+          "x": 319.09375,
+          "y": 690.78125
+        },
+        {
+          "year": "1978",
+          "x": 585.640625,
+          "y": 730.9375
+        },
+        {
+          "year": "2020",
+          "x": 550.953125,
+          "y": 699.28125
+        }
+      ],
+      "initial": "华北 / 北京4 份档案",
+      "afterProvince": "华东 / 上海1 份档案",
+      "afterCity": "建党 · 开天辟地",
+      "shot": "D:/Qoder/time-archive/artifacts/release-acceptance-20261129/02-map-desktop.png"
+    },
+    "event": {
+      "path": "#/event/1919",
+      "overflow": false,
+      "title": "五四",
+      "progress": {},
+      "settings": {},
+      "initialDisabled": true,
+      "audioStatus": "环境音播放中",
+      "mutedStatus": "环境音已静音",
+      "chat": "双声对话完成，考据官引用已同步到图谱",
+      "afterComplete": {
+        "path": "#/event/1919",
+        "overflow": false,
+        "title": "五四",
+        "progress": {
+          "readEvents": [
+            "1919"
+          ],
+          "askedEvents": [
+            "1919"
+          ],
+          "completedEvents": [
+            "1919"
+          ]
+        },
+        "settings": {
+          "muted": true,
+          "reducedMotion": false,
+          "readingMode": false,
+          "mapOpen": false
+        }
+      },
+      "galleryOpened": "IMG",
+      "galleryClosed": true,
+      "shot": "D:/Qoder/time-archive/artifacts/release-acceptance-20261129/03-event-1919-desktop.png"
+    },
+    "data": {
+      "cards": 4,
+      "sources": [
+        "S2",
+        "S1"
+      ],
+      "mobileList": "none",
+      "focusedSource": "source-S2",
+      "shot": "D:/Qoder/time-archive/artifacts/release-acceptance-20261129/04-data-desktop.png"
+    }
+  },
+  "mobile": {
+    "home": {
+      "path": "#/",
+      "overflow": false,
+      "title": "知来路，明去处。",
+      "progress": {
+        "readEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "askedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "completedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ]
+      },
+      "settings": {
+        "muted": true,
+        "reducedMotion": false,
+        "readingMode": false,
+        "mapOpen": false
+      },
+      "progressText": true,
+      "shot": "D:/Qoder/time-archive/artifacts/release-acceptance-20261129/12-home-mobile.png"
+    },
+    "map": {
+      "path": "#/map",
+      "overflow": false,
+      "title": "从全国，到一省，再到一座城。",
+      "progress": {
+        "readEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "askedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "completedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ]
+      },
+      "settings": {
+        "muted": true,
+        "reducedMotion": false,
+        "readingMode": false,
+        "mapOpen": false
+      },
+      "markers": 6,
+      "shot": "D:/Qoder/time-archive/artifacts/release-acceptance-20261129/13-map-mobile.png"
+    },
+    "event": {
+      "path": "#/event/2020",
+      "overflow": false,
+      "title": "北斗",
+      "progress": {
+        "readEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "askedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "completedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ]
+      },
+      "settings": {
+        "muted": true,
+        "reducedMotion": false,
+        "readingMode": false,
+        "mapOpen": false
+      },
+      "dataDisplay": {
+        "chart": "none",
+        "list": "grid"
+      },
+      "shot": "D:/Qoder/time-archive/artifacts/release-acceptance-20261129/14-event-2020-mobile.png"
+    },
+    "summit": {
+      "path": "#/summit",
+      "overflow": false,
+      "title": "山顶之外，还有更高的山。",
+      "progress": {
+        "readEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "askedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "completedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ]
+      },
+      "settings": {
+        "muted": true,
+        "reducedMotion": false,
+        "readingMode": false,
+        "mapOpen": false
+      },
+      "dataPanel": {
+        "items": 4,
+        "columns": "137.5px 137.5px"
+      },
+      "shot": "D:/Qoder/time-archive/artifacts/release-acceptance-20261129/15-summit-mobile.png"
+    }
+  },
+  "progress": {
+    "1921": {
+      "path": "#/event/1921",
+      "overflow": false,
+      "title": "建党",
+      "progress": {
+        "readEvents": [
+          "1919",
+          "1921"
+        ],
+        "askedEvents": [
+          "1919",
+          "1921"
+        ],
+        "completedEvents": [
+          "1919",
+          "1921"
+        ]
+      },
+      "settings": {
+        "muted": true,
+        "reducedMotion": false,
+        "readingMode": false,
+        "mapOpen": false
+      }
+    },
+    "1949": {
+      "path": "#/event/1949",
+      "overflow": false,
+      "title": "开国",
+      "progress": {
+        "readEvents": [
+          "1919",
+          "1921",
+          "1949"
+        ],
+        "askedEvents": [
+          "1919",
+          "1921",
+          "1949"
+        ],
+        "completedEvents": [
+          "1919",
+          "1921",
+          "1949"
+        ]
+      },
+      "settings": {
+        "muted": true,
+        "reducedMotion": false,
+        "readingMode": false,
+        "mapOpen": false
+      }
+    },
+    "1964": {
+      "path": "#/event/1964",
+      "overflow": false,
+      "title": "原子弹",
+      "progress": {
+        "readEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964"
+        ],
+        "askedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964"
+        ],
+        "completedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964"
+        ]
+      },
+      "settings": {
+        "muted": true,
+        "reducedMotion": false,
+        "readingMode": false,
+        "mapOpen": false
+      }
+    },
+    "1978": {
+      "path": "#/event/1978",
+      "overflow": false,
+      "title": "改革开放",
+      "progress": {
+        "readEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978"
+        ],
+        "askedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978"
+        ],
+        "completedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978"
+        ]
+      },
+      "settings": {
+        "muted": true,
+        "reducedMotion": false,
+        "readingMode": false,
+        "mapOpen": false
+      },
+      "dataValues": [
+        "12 月",
+        "18—22 日",
+        "经济建设"
+      ]
+    },
+    "2020": {
+      "path": "#/event/2020",
+      "overflow": false,
+      "title": "北斗",
+      "progress": {
+        "readEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "askedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "completedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ]
+      },
+      "settings": {
+        "muted": true,
+        "reducedMotion": false,
+        "readingMode": false,
+        "mapOpen": false
+      }
+    },
+    "summit": {
+      "path": "#/summit",
+      "overflow": false,
+      "title": "山顶之外，还有更高的山。",
+      "progress": {
+        "readEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "askedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ],
+        "completedEvents": [
+          "1919",
+          "1921",
+          "1949",
+          "1964",
+          "1978",
+          "2020"
+        ]
+      },
+      "settings": {
+        "muted": true,
+        "reducedMotion": false,
+        "readingMode": false,
+        "mapOpen": false
+      },
+      "lights": 6,
+      "dataPanel": {
+        "items": 4,
+        "text": "KEY COORDINATES / 大国重器自立、改革，走向全球服务。自力更生1964.10.16第一颗原子弹爆炸成功1964 档案 · S2协同攻关1962.11中央专委成立1964 档案 · S1改革开放1978.12工作中心转向经济建设1978 档案 · S1全球服务30 颗北斗三号组网卫星2020 档案 · S1"
+      },
+      "shot": "D:/Qoder/time-archive/artifacts/release-acceptance-20261129/05-summit-desktop.png"
+    }
+  },
+  "media": {
+    "1919": {
+      "overflow": false,
+      "playback": {
+        "paused": false,
+        "currentTime": 0.6079,
+        "duration": 6,
+        "width": 1280,
+        "height": 720,
+        "error": null
+      },
+      "track": {
+        "src": "http://127.0.0.1:4183/media/events/archive-captions.vtt",
+        "readyState": 2
+      },
+      "audioStatus": "视频播放中，环境音已降低"
+    },
+    "1921": {
+      "overflow": false,
+      "playback": {
+        "paused": false,
+        "currentTime": 0.6019,
+        "duration": 6,
+        "width": 1280,
+        "height": 720,
+        "error": null
+      },
+      "track": {
+        "src": "http://127.0.0.1:4183/media/events/archive-captions.vtt",
+        "readyState": 2
+      },
+      "audioStatus": "视频播放中，环境音已降低"
+    },
+    "1949": {
+      "overflow": false,
+      "playback": {
+        "paused": false,
+        "currentTime": 0.6066,
+        "duration": 6,
+        "width": 1280,
+        "height": 720,
+        "error": null
+      },
+      "track": {
+        "src": "http://127.0.0.1:4183/media/events/archive-captions.vtt",
+        "readyState": 2
+      },
+      "audioStatus": "视频播放中，环境音已降低"
+    },
+    "1964": {
+      "overflow": false,
+      "playback": {
+        "paused": false,
+        "currentTime": 0.6077,
+        "duration": 6,
+        "width": 1280,
+        "height": 720,
+        "error": null
+      },
+      "track": {
+        "src": "http://127.0.0.1:4183/media/events/archive-captions.vtt",
+        "readyState": 2
+      },
+      "audioStatus": "视频播放中，环境音已降低"
+    },
+    "1978": {
+      "overflow": false,
+      "playback": {
+        "paused": false,
+        "currentTime": 0.6067,
+        "duration": 6,
+        "width": 1280,
+        "height": 720,
+        "error": null
+      },
+      "track": {
+        "src": "http://127.0.0.1:4183/media/events/archive-captions.vtt",
+        "readyState": 2
+      },
+      "audioStatus": "视频播放中，环境音已降低"
+    },
+    "2020": {
+      "overflow": false,
+      "playback": {
+        "paused": false,
+        "currentTime": 0.602,
+        "duration": 6,
+        "width": 1280,
+        "height": 720,
+        "error": null
+      },
+      "track": {
+        "src": "http://127.0.0.1:4183/media/events/archive-captions.vtt",
+        "readyState": 2
+      },
+      "audioStatus": "视频播放中，环境音已降低"
+    }
+  },
+  "errors": [],
+  "failedRequests": []
+}
