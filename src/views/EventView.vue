@@ -15,6 +15,26 @@ const failedMedia = ref([])
 
 const eventData = computed(() => eventStore.currentEvent)
 
+const readingMinutes = computed(() => {
+  const event = eventData.value
+  if (!event?.deepDive) return null
+  const dive = event.deepDive
+  const text = [
+    event.summary,
+    ...event.facts.map((fact) => fact.text),
+    event.letter.body,
+    ...event.data.flatMap((item) => [item.label, String(item.value), item.unit]),
+    ...event.graph.nodes.flatMap((node) => [node.name, node.description]),
+    ...event.sources.map((source) => source.title),
+    dive.lead,
+    ...dive.sections.flatMap((section) => [section.title, section.body]),
+    ...dive.timeline.map((item) => item.text),
+    ...dive.terms.flatMap((item) => [item.term, item.definition]),
+    ...dive.questions.flatMap((item) => [item.question, item.answer]),
+  ]
+  return Math.round(text.join('').replace(/\s/g, '').length / 350)
+})
+
 const mediaEntries = computed(() => {
   const event = eventData.value
   if (!event) return []
@@ -230,8 +250,84 @@ function handleCitations(ids) {
         <DualAgentChat :event="eventData" @cite="handleCitations" />
       </article>
 
-      <article class="archive-panel source-panel">
+      <article v-if="eventData.deepDive" class="archive-panel deep-dive-panel">
         <span class="panel-index">08</span>
+        <div class="panel-heading">
+          <div>
+            <h2>细读档案</h2>
+            <p>从背景、过程到影响，把事实放回可理解的历史情境。</p>
+          </div>
+          <span class="panel-tag">约 {{ readingMinutes }} 分钟</span>
+        </div>
+        <p class="deep-dive-lead">{{ eventData.deepDive.lead }}</p>
+
+        <div class="deep-dive-sections">
+          <section v-for="(section, index) in eventData.deepDive.sections" :key="section.title">
+            <span class="deep-dive-number">{{ String(index + 1).padStart(2, '0') }}</span>
+            <h3>{{ section.title }}</h3>
+            <p>{{ section.body }}</p>
+            <div class="deep-dive-citations" aria-label="本节史料引用">
+              <button
+                v-for="sourceId in section.sourceIds"
+                :key="sourceId"
+                class="fact-source"
+                type="button"
+                @click="scrollToSource(sourceId)"
+              >
+                {{ sourceId }}
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <section class="deep-dive-block" aria-labelledby="deep-dive-timeline">
+          <h3 id="deep-dive-timeline">时间坐标</h3>
+          <ol class="deep-dive-timeline">
+            <li v-for="item in eventData.deepDive.timeline" :key="`${item.year}-${item.text}`">
+              <time>{{ item.year }}</time>
+              <p>{{ item.text }}</p>
+              <button class="fact-source" type="button" @click="scrollToSource(item.sourceId)">{{ item.sourceId }}</button>
+            </li>
+          </ol>
+        </section>
+
+        <section class="deep-dive-block" aria-labelledby="deep-dive-terms">
+          <h3 id="deep-dive-terms">关键词</h3>
+          <dl class="deep-dive-terms">
+            <div v-for="item in eventData.deepDive.terms" :key="item.term">
+              <dt>{{ item.term }}</dt>
+              <dd>
+                {{ item.definition }}
+                <button v-if="item.sourceId" class="fact-source" type="button" @click="scrollToSource(item.sourceId)">{{ item.sourceId }}</button>
+              </dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="deep-dive-block" aria-labelledby="deep-dive-questions">
+          <h3 id="deep-dive-questions">理解与回看</h3>
+          <ol class="deep-dive-questions">
+            <li v-for="item in eventData.deepDive.questions" :key="item.question">
+              <h4>{{ item.question }}</h4>
+              <p>{{ item.answer }}</p>
+              <div class="deep-dive-citations" aria-label="本回答史料引用">
+                <button
+                  v-for="sourceId in item.sourceIds"
+                  :key="sourceId"
+                  class="fact-source"
+                  type="button"
+                  @click="scrollToSource(sourceId)"
+                >
+                  {{ sourceId }}
+                </button>
+              </div>
+            </li>
+          </ol>
+        </section>
+      </article>
+
+      <article class="archive-panel source-panel" :class="{ 'source-panel--wide': eventData.deepDive }">
+        <span class="panel-index">{{ eventData.deepDive ? '09' : '08' }}</span>
         <h2>史料来源</h2>
         <ul class="source-list">
           <li
