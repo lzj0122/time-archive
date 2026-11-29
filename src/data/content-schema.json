@@ -38,6 +38,7 @@
     "facts": {
       "type": "array",
       "minItems": 3,
+      "maxItems": 3,
       "items": {
         "type": "object",
         "required": ["text", "sourceId"],
@@ -75,6 +76,7 @@
         "gallery": {
           "type": "array",
           "minItems": 2,
+          "maxItems": 2,
           "items": { "$ref": "#/definitions/nonEmpty" }
         },
         "video": { "$ref": "#/definitions/nonEmpty" }
@@ -124,6 +126,7 @@
     "data": {
       "type": "array",
       "minItems": 3,
+      "maxItems": 4,
       "items": {
         "type": "object",
         "required": ["label", "value", "unit", "year", "sourceId"],
