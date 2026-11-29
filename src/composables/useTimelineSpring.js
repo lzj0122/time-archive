@@ -51,7 +51,8 @@ export function useTimelineSpring(rootRef, { isIntroPlaying, onSelect, onOpen, o
     if (progressLine) progressLine.style.transform = `scaleX(${progress})`
     if (cursor) cursor.style.left = `${progress * 100}%`
     if (hasInteracted) onProgress?.(progress)
-    setActive(progress * (nodeCount - 1), false)
+    // Keep the selected year stable while the visual spring catches up.
+    setActive((hasInteracted ? target : progress) * (nodeCount - 1), false)
   }
 
   function loop() {
