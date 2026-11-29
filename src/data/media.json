@@ -39,24 +39,24 @@
     {
       "id": "1919-video",
       "type": "video",
-      "title": "五四运动动态影像",
-      "status": "missing",
-      "license": "仅接受公版或自制",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：不得把非原始影像冒充历史现场。",
-      "reason": "尚未选定可核验的公版影像，也未生成自制动态影像。"
+      "title": "五四档案图像动态推镜",
+      "status": "ready",
+      "license": "CC0（自制动态处理）；原图为 Public domain",
+      "source": "Time Archive 项目内自制动态处理；原图来源：https://commons.wikimedia.org/wiki/File:Student_Demonstrations,_June_4th_and_5th,_1919_1.jpg",
+      "credit": "Time Archive 项目组（程序生成）；制作日期：2026-11-29",
+      "caption": "以 1919 年公版史料照片制作缓慢推镜；自制动态处理，无原始历史影像，不是历史现场影片。",
+      "localPath": "/media/events/1919-timeline.mp4"
     },
     {
       "id": "1919-ambient",
       "type": "audio",
       "title": "五四运动环境音",
-      "status": "missing",
-      "license": "仅接受 CC0",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：低音量、无对白的档案馆环境声。",
-      "reason": "尚未选定 CC0 音源，也未生成 CC0 自制环境音。"
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（程序生成）；制作日期：2026-11-29",
+      "caption": "低音量、无对白的档案馆空间底噪；程序生成，不冒充历史现场录音。",
+      "localPath": "/media/events/1919-ambient.wav"
     }
   ],
   "1921": [
@@ -99,24 +99,24 @@
     {
       "id": "1921-video",
       "type": "video",
-      "title": "建党动态影像",
-      "status": "missing",
-      "license": "仅接受公版或自制",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：不得把非原始影像冒充历史现场。",
-      "reason": "尚未选定可核验的公版影像，也未生成自制动态影像。"
+      "title": "建党前上海城市图像推镜",
+      "status": "ready",
+      "license": "CC0（自制动态处理）；原图为 Public domain",
+      "source": "Time Archive 项目内自制动态处理；原图来源：https://commons.wikimedia.org/wiki/File:On_the_Nanking_Rd.,_Shanghai_LOC_14496587376.jpg",
+      "credit": "Time Archive 项目组（程序生成）；制作日期：2026-11-29",
+      "caption": "以约 1915—1920 年上海南京路公版照片制作缓慢推镜；仅作城市背景，不是 1921 年会址或现场影像。",
+      "localPath": "/media/events/1921-timeline.mp4"
     },
     {
       "id": "1921-ambient",
       "type": "audio",
       "title": "建党环境音",
-      "status": "missing",
-      "license": "仅接受 CC0",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：低音量、无对白的档案馆环境声。",
-      "reason": "尚未选定 CC0 音源，也未生成 CC0 自制环境音。"
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（程序生成）；制作日期：2026-11-29",
+      "caption": "低音量、无对白的室内空间底噪；程序生成，不冒充历史现场录音。",
+      "localPath": "/media/events/1921-ambient.wav"
     }
   ],
   "1949": [
@@ -159,24 +159,24 @@
     {
       "id": "1949-video",
       "type": "video",
-      "title": "开国动态影像",
-      "status": "missing",
-      "license": "仅接受公版或自制",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：优先自制档案动态图，不使用授权不明的历史影片。",
-      "reason": "尚未选定可核验的公版影像，也未生成自制动态影像。"
+      "title": "1949 年前北平城市背景推镜",
+      "status": "ready",
+      "license": "CC0（自制动态处理）；原图为 Public domain",
+      "source": "Time Archive 项目内自制动态处理；原图来源：https://commons.wikimedia.org/wiki/File:Beijing_quan_tu_=_Peking_LOC_2006458553_(cropped)_Tiananmen_Area.jpg",
+      "credit": "Time Archive 项目组（程序生成）；制作日期：2026-11-29",
+      "caption": "以 1914 年天安门地区公版地图制作缓慢推镜；仅作城市空间背景，不是开国大典现场影像。",
+      "localPath": "/media/events/1949-timeline.mp4"
     },
     {
       "id": "1949-ambient",
       "type": "audio",
       "title": "开国环境音",
-      "status": "missing",
-      "license": "仅接受 CC0",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：低音量、无对白的档案馆环境声。",
-      "reason": "尚未选定 CC0 音源，也未生成 CC0 自制环境音。"
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（程序生成）；制作日期：2026-11-29",
+      "caption": "低音量、无对白的旷野空间底噪；程序生成，不冒充历史现场录音。",
+      "localPath": "/media/events/1949-ambient.wav"
     }
   ],
   "1964": [
@@ -216,24 +216,24 @@
     {
       "id": "1964-video",
       "type": "video",
-      "title": "两弹一星动态影像",
-      "status": "missing",
-      "license": "仅接受公版或自制",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：可用自制抽象动态图呈现科研协作，不冒充历史现场。",
-      "reason": "尚未选定可核验的公版影像，也未生成自制动态影像。"
+      "title": "两弹一星研制主题示意推镜",
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（程序生成）；制作日期：2026-11-29",
+      "caption": "以项目自制罗布泊主题示意图制作缓慢推镜；自制动态示意，无原始历史影像，不是历史现场照片或影片。",
+      "localPath": "/media/events/1964-timeline.mp4"
     },
     {
       "id": "1964-ambient",
       "type": "audio",
       "title": "戈壁环境音",
-      "status": "missing",
-      "license": "仅接受 CC0",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：低音量、无对白的风沙与空间环境声。",
-      "reason": "尚未选定 CC0 音源，也未生成 CC0 自制环境音。"
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（程序生成）；制作日期：2026-11-29",
+      "caption": "低音量、无对白的戈壁风沙与空间底噪；程序生成，不冒充历史现场录音。",
+      "localPath": "/media/events/1964-ambient.wav"
     }
   ],
   "1978": [
