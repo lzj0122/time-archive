@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">2020 年北斗三号全球卫星导航系统开通主题示意</title>
+  <desc id="desc">以地球、轨道和卫星符号呈现北斗全球服务主题，不是历史现场照片。</desc>
+  <rect width="1600" height="900" fill="#f4efe4"/>
+  <rect x="0" y="0" width="28" height="900" fill="#a33b2b"/>
+  <circle cx="1270" cy="390" r="330" fill="#15324a" opacity="0.05"/>
+  <circle cx="1270" cy="390" r="250" fill="none" stroke="#15324a" stroke-width="3" opacity="0.24"/>
+  <circle cx="1270" cy="390" r="170" fill="#15324a" opacity="0.92"/>
+  <path d="M1130 300 Q1270 380 1410 300 M1130 480 Q1270 400 1410 480" fill="none" stroke="#f4efe4" stroke-width="3" opacity="0.32"/>
+  <ellipse cx="1270" cy="390" rx="310" ry="120" fill="none" stroke="#a33b2b" stroke-width="4" transform="rotate(-24 1270 390)"/>
+  <ellipse cx="1270" cy="390" rx="300" ry="105" fill="none" stroke="#15324a" stroke-width="3" transform="rotate(38 1270 390)"/>
+  <g fill="#a33b2b">
+    <circle cx="1030" cy="500" r="13"/><circle cx="1465" cy="245" r="13"/><circle cx="1405" cy="565" r="13"/>
+  </g>
+  <g stroke="#a33b2b" stroke-width="5" fill="#f4efe4">
+    <rect x="1010" y="480" width="40" height="40" rx="5" transform="rotate(-24 1030 500)"/>
+    <rect x="1445" y="225" width="40" height="40" rx="5" transform="rotate(-24 1465 245)"/>
+    <rect x="1385" y="545" width="40" height="40" rx="5" transform="rotate(-24 1405 565)"/>
+  </g>
+  <text x="120" y="120" fill="#15324a" font-family="sans-serif" font-size="28" letter-spacing="8">TIME ARCHIVE · 2020</text>
+  <text x="120" y="280" fill="#15324a" font-family="serif" font-size="112" font-weight="700">2020 · 北斗</text>
+  <text x="124" y="370" fill="#a33b2b" font-family="serif" font-size="52">北斗三号全球卫星导航系统正式开通</text>
+  <line x1="124" y1="430" x2="880" y2="430" stroke="#15324a" stroke-width="2" opacity="0.25"/>
+  <g font-family="sans-serif">
+    <rect x="124" y="500" width="330" height="210" rx="18" fill="#ffffff" opacity="0.72"/>
+    <rect x="474" y="500" width="330" height="210" rx="18" fill="#ffffff" opacity="0.72"/>
+    <text x="164" y="558" fill="#15324a" font-size="26" letter-spacing="4">日期</text>
+    <text x="164" y="644" fill="#15324a" font-family="serif" font-size="42" font-weight="700">2020.07.31</text>
+    <text x="514" y="558" fill="#15324a" font-size="26" letter-spacing="4">组网卫星</text>
+    <text x="514" y="644" fill="#15324a" font-family="serif" font-size="46" font-weight="700">30 颗</text>
+  </g>
+  <text x="124" y="806" fill="#15324a" font-family="sans-serif" font-size="26">独立创新 · 开放兼容 · 服务全球</text>
+  <text x="124" y="850" fill="#a33b2b" font-family="sans-serif" font-size="24">Time Archive 项目组自制 · 2026-11-29 · CC0（自制） · 示意，非历史现场照片</text>
+</svg>
