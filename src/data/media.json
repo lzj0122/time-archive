@@ -298,57 +298,57 @@
     {
       "id": "2020-hero",
       "type": "image",
-      "title": "北斗主视觉",
-      "status": "missing",
-      "license": "待核实（仅接受 CC0/公版）",
-      "source": "待补充",
-      "credit": "待补充",
-      "caption": "待选：北斗卫星、发射或应用场景的公版/自制图像。",
-      "reason": "现代航天照片通常受版权保护，尚未找到可核验的公版素材。"
+      "title": "2020 · 北斗（自制主题示意）",
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（AI 辅助绘制）；制作日期：2026-11-29",
+      "localPath": "/media/events/2020-hero-diagram.svg",
+      "caption": "2020 年 7 月 31 日北斗三号全球卫星导航系统正式开通主题示意；示意，非历史现场照片。"
     },
     {
       "id": "2020-gallery-1",
       "type": "image",
-      "title": "北斗史料图一",
-      "status": "missing",
-      "license": "待核实（仅接受 CC0/公版）",
-      "source": "待补充",
-      "credit": "待补充",
-      "caption": "待选：组网发射或卫星导航系统相关公版图像。",
-      "reason": "尚未找到作者、来源与公版许可均可核验的图片。"
+      "title": "北斗三号全球组网构成（自制示意图）",
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（AI 辅助绘制）；制作日期：2026-11-29",
+      "localPath": "/media/events/2020-gallery-1.svg",
+      "caption": "以 30 颗组网卫星和 MEO 24 颗、IGSO 3 颗、GEO 3 颗说明构成；轨道比例为示意，非历史现场照片。"
     },
     {
       "id": "2020-gallery-2",
       "type": "image",
-      "title": "北斗史料图二",
-      "status": "missing",
-      "license": "待核实（仅接受 CC0/公版）",
-      "source": "待补充",
-      "credit": "待补充",
-      "caption": "待选：交通运输、农业或防灾应用相关公版图像。",
-      "reason": "尚未找到作者、来源与公版许可均可核验的图片。"
+      "title": "北斗全球服务应用（自制示意图）",
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（AI 辅助绘制）；制作日期：2026-11-29",
+      "localPath": "/media/events/2020-gallery-2.svg",
+      "caption": "用交通运输、农业和防灾减灾三个场景说明北斗应用；示意，非历史现场照片。"
     },
     {
       "id": "2020-video",
       "type": "video",
-      "title": "北斗动态影像",
-      "status": "missing",
-      "license": "仅接受公版或自制",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：自制卫星轨道与全球服务示意动画。",
-      "reason": "尚未选定可核验的公版影像，也未生成自制动态影像。"
+      "title": "北斗全球服务动态示意",
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（AI 辅助绘制与生成）；制作日期：2026-11-29",
+      "localPath": "/media/events/2020-beidou-timeline.mp4",
+      "caption": "以缓慢推镜呈现地球、轨道与卫星主题；自制动态示意，无原始历史影像。"
     },
     {
       "id": "2020-ambient",
       "type": "audio",
       "title": "北斗环境音",
-      "status": "missing",
-      "license": "仅接受 CC0",
-      "source": "待选或待自制",
-      "credit": "待补充",
-      "caption": "待制作：低音量、无对白的电子脉冲与空间环境声。",
-      "reason": "尚未选定 CC0 音源，也未生成 CC0 自制环境音。"
+      "status": "ready",
+      "license": "CC0（自制）",
+      "source": "Time Archive 项目内自制（无外部素材）",
+      "credit": "Time Archive 项目组（程序生成）；制作日期：2026-11-29",
+      "localPath": "/media/events/2020-ambient.wav",
+      "caption": "低音量、无对白的电子脉冲与空间底噪；自制 CC0 环境音。"
     }
   ]
 }
